@@ -531,6 +531,10 @@ F:/ai-chat-assistant/
 
 ---
 
-## License
+## 实现项目效果
+<img width="1912" height="948" alt="395bb0de432974abaa022fa867f3ee36" src="https://github.com/user-attachments/assets/d6626b08-1df9-4b88-9147-b75550d8212a" />
+<img width="1912" height="948" alt="a811e15c3f6a85e5e848823eedcba925" src="https://github.com/user-attachments/assets/f259efd9-4e52-46bb-958c-a7eb203de522" />
+<img width="1912" height="948" alt="5920a2a5c1ebc65e40147fc72bd5f02a" src="https://github.com/user-attachments/assets/e293022a-1a7b-4725-a245-a384cc3dfb5f" />
+<img width="1911" height="950" alt="image" src="https://github.com/user-attachments/assets/159bf608-2037-4e49-a27b-9a56294057fc" />
 
-MIT
+
