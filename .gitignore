@@ -1,0 +1,37 @@
+# environment
+.env
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# vector database & data
+backend/app/data/chroma/
+backend/data/chat.db
+backend/app/data/documents_meta.json
+backend/app/data/documents/*.pdf
+
+# generated files
+project-intro.pdf
+
+# node
+node_modules/
+.next/
+npm-debug.log*
+
+# ide
+.vscode/
+.idea/
+
+# claude
+.claude/
+
+# docker
+.docker/
+
+# os
+.DS_Store
+Thumbs.db
